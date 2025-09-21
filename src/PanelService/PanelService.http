@@ -1,0 +1,6 @@
+@PanelService_HostAddress = http://localhost:5213
+
+GET {{PanelService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
