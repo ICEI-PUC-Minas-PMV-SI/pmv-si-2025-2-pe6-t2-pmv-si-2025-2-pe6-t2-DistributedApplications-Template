@@ -1,0 +1,89 @@
+﻿# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*bin/
+*obj/
+# Visual Studio Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.bak
+*.ncb
+*.opendb
+*.cache
+*.config
+*.dbmdl
+
+# Arquivos de pacotes
+*.nuget/
+*.nupkg
+packages/
+
+# Arquivos de publicação
+publish/
+*.Publish.xml
+
+# Test results
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Backup e outros
+*.db
+*.mdf
+*.ldf
+*.sqlite
+
+# dependências
+node_modules/
+
+# build e cache
+.expo/
+.expo-shared/
+dist/
+build/
+web-build/
+android/
+ios/
+*.apk
+*.aab
+
+# arquivos de configuração locais
+.env
+.env.local
+.env.*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+expo-error.log
+
+# sistema operacional
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+# backups temporários
+*.tmp
+*.bak
+
